@@ -1,0 +1,13 @@
+torch
+torchvision
+transformers
+datasets
+huggingface-hub
+accelerate
+torchmetrics[detection]
+pycocotools
+timm
+gradio
+matplotlib
+numpy
+pillow
